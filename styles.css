@@ -1,0 +1,202 @@
+.navbar {
+    display: flex;
+    gap: 400px;
+    border-bottom: 1px solid;
+    padding: 20px 50px;
+    height: 150px;
+    
+    
+}
+.img1 {
+    position: relative;
+    bottom: 200px;
+    width: 200px;
+    height: 500px;
+
+}
+.navlink  {
+    display: flex;
+    gap: 60px;
+    position: relative;
+    top: 60px;
+}
+a {
+    text-decoration: none;
+    font-size: 30px;
+    position: relative;
+    left: 200px
+}
+.join-us {
+    position: relative;
+    right: 100px;
+    top: 50px;
+    font-size: 20px;
+    padding-left: 60px;
+    padding-right: 60px;
+    border-radius: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: orange;
+    color: aliceblue;
+    
+}
+.heading {
+    position: relative;
+    top: 100px;
+    left: 300px;
+    font-size: 30px;
+}
+.explore-us {
+    position: relative;
+    top: 100px;
+    left: 300px;
+    font-size: 30px;
+    padding: 30px;
+    background-color: orange;
+    border-radius: 10px;
+}
+.img2 {
+    position: relative;
+    left: 500px;
+    width: 1000px;
+    height: 700px;
+    bottom: 165px;
+    
+}
+.container2 {
+    position: relative;
+    font-size: 30px;
+    left: 700px;
+    bottom: 250px;
+       
+
+}
+.container1 {
+    position: relative;
+    font-size: 30px;
+    border: 2px solid;
+    width: fit-content;
+    padding: 20PX;
+}
+.container3 {
+    position: relative;
+    font-size: 30px;
+    bottom: 550px;
+    left: 1400px;
+    border: 2px solid;
+    width: fit-content;
+    padding: 20PX;
+    
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    position: relative;
+    left: 300px
+}
+.img5 {
+    max-width: 50%;
+    position: relative;
+    left: 100px;
+    height: auto;
+}
+.subheading{
+position: relative;
+left: 1200px;
+bottom: 1200px;
+font-size: 20px;
+
+}
+.pricing{
+    background-color: orange;
+    text-align: center;
+    position: relative;
+    bottom: 508px;
+    padding-bottom: 100px;
+    padding-top: 100px;
+    font-size: 30px;
+    color: white;
+}
+.card1 {
+    border: 2px solid;
+    display: inline-block;
+    color: black;
+    background-color: azure;
+    height: 600px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-right: 1000px;
+    width: 300px;
+    padding-top: 20px;
+}
+.card2 {
+    border: 2px solid;
+    display: inline-block;
+    color: black;
+    background-color: azure;
+    height: 600px;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 300px;
+    padding-top: 20px;
+ 
+}
+.card3 {
+    border: 2px solid;
+    display: inline-block;
+    color: black;
+    background-color: azure;
+    height: 600px;
+    padding-left: 20px;
+    padding-right: 20px;
+position: relative;
+bottom: 620px;
+    width: 300px;
+    padding-top: 20px;
+}
+.heading8 {
+    margin-left: 600px;
+    position: relative;
+    bottom: 500px;
+    font-size: 30px;
+}
+.tutor1{
+    position: relative;
+    left: 500px;
+    bottom: 100px;
+}
+.tutor2 {
+    position: relative;
+    left: 50px;
+    bottom: 00px;
+}
+.subheading12 {
+    background-image: url("https://images.pexels.com/photos/34149170/pexels-photo-34149170.jpeg");
+background-attachment: fixed;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+color: aliceblue;
+margin-bottom: 200px;
+height: 2000px;
+width: auto;
+
+}
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    background-color: rgb(187, 241, 241);
+    padding: 20px;
+    
+}
+.social{
+    position: relative;
+    right: 200px;
+}
+.copyright {
+    text-align: center;
+    font-size: 20px;
+}
